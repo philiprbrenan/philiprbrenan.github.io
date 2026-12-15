@@ -1,0 +1,624 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Big Meow / El Gran Miau</title>
+
+<style>
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    background: #f4f0e7;
+    color: #25313a;
+    font-family: Georgia, "Times New Roman", serif;
+  }
+
+  main {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 28px 22px 60px;
+  }
+
+  h1 {
+    text-align: center;
+    font-size: clamp(2rem, 5vw, 3.3rem);
+    margin: 10px 0 8px;
+    color: #174c65;
+  }
+
+  h2 {
+    text-align: center;
+    font-size: 1.8rem;
+    color: #527b61;
+    margin: 0 0 35px;
+    font-weight: normal;
+  }
+
+  .page {
+    display: grid;
+    grid-template-columns:
+      minmax(200px, 0.85fr)
+      minmax(200px, 0.85fr)
+      minmax(280px, 1.3fr);
+    gap: 24px;
+    align-items: center;
+    padding: 28px 0;
+    border-bottom: 1px solid #d6d0c4;
+    min-height: 280px;
+  }
+
+  .english {
+    font-size: 1.2rem;
+    line-height: 1.6;
+  }
+
+  .spanish {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    color: #315b43;
+  }
+
+  .language {
+    font: bold 0.8rem sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+    color: #64717a;
+  }
+
+  figure {
+    margin: 0;
+  }
+
+  figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 420px;
+    object-fit: contain;
+    border-radius: 14px;
+    box-shadow: 0 5px 18px #26374625;
+  }
+
+  figcaption {
+    font: italic 0.9rem/1.4 sans-serif;
+    color: #64717a;
+    margin-top: 8px;
+  }
+
+  @media (max-width: 850px) {
+    .page {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    figure {
+      grid-column: 1 / -1;
+    }
+
+    figure img {
+      max-height: 350px;
+      margin: auto;
+    }
+  }
+
+  @media (max-width: 550px) {
+    main {
+      padding: 18px 16px 40px;
+    }
+
+    .page {
+      grid-template-columns: 1fr;
+      gap: 18px;
+      padding: 22px 0;
+    }
+
+    figure {
+      grid-column: auto;
+    }
+
+    .english, .spanish {
+      font-size: 1.15rem;
+    }
+  }
+
+  @media print {
+    body {
+      background: white;
+    }
+
+    main {
+      max-width: none;
+      padding: 0;
+    }
+
+    .page {
+      break-inside: avoid;
+      min-height: 0;
+      padding: 12px 0;
+    }
+
+    figure img {
+      max-height: 230px;
+      box-shadow: none;
+    }
+  }
+</style>
+</head>
+
+<body>
+<main>
+
+<h1>The Big Meow</h1>
+<h2>El Gran Miau</h2>
+
+
+<!-- PAGE 1 -->
+
+<section class="page">
+
+<div class="english">
+<div class="language">English</div>
+It was a warm, sunny day.<br>
+The sky was blue.<br>
+The sea was calm.<br>
+A soft wind blew<br>
+through the trees.
+</div>
+
+<div class="spanish">
+<div class="language">Español</div>
+Era un día cálido y soleado.<br>
+El cielo era azul.<br>
+El mar estaba tranquilo.<br>
+Una brisa suave soplaba<br>
+entre los árboles.
+</div>
+
+<figure>
+<img src="images/01-Tom.png" alt="Tom at the beach.">
+<figcaption>Tom at the beach / Tom en la playa.</figcaption>
+</figure>
+
+</section>
+
+
+<!-- PAGE 2 -->
+
+<section class="page">
+
+<div class="english">
+<div class="language">English</div>
+There was a little cat<br>
+called Tom.<br>
+Tom was a very naughty<br>
+cat!<br><br>
+
+He was sitting on a<br>
+big surfboard by the sea.<br>
+He liked the sun.<br>
+He liked the sea.<br>
+But then a big wave came.<br><br>
+
+Splash! Crash! Whoosh!<br><br>
+
+The surfboard went<br>
+out to sea.<br>
+Past the rocks,<br>
+past the beach,<br>
+and on to a small island.
+</div>
+
+<div class="spanish">
+<div class="language">Español</div>
+Había un gatito<br>
+que se llamaba Tom.<br>
+¡Tom era un gato<br>
+muy travieso!<br><br>
+
+Estaba sentado en una<br>
+tabla de surf grande,<br>
+junto al mar.<br>
+Le gustaba el sol.<br>
+Le gustaba el mar.<br>
+Pero entonces llegó<br>
+una ola enorme.<br><br>
+
+¡Plas! ¡Cataplum! ¡Fuuuush!<br><br>
+
+La tabla se fue mar adentro.<br>
+Pasó las rocas,<br>
+pasó la playa<br>
+y llegó hasta una<br>
+pequeña isla.
+</div>
+
+<figure>
+<img src="images/02-SurfingToTheIsland.png"
+     alt="Tom surfing towards the island.">
+<figcaption>Surfing to the island / Rumbo a la isla.</figcaption>
+</figure>
+
+</section>
+
+
+<!-- PAGE 3 -->
+
+<section class="page">
+
+<div class="english">
+<div class="language">English</div>
+"Oh dear!" said Tom.<br>
+"How do I get home?"
+</div>
+
+<div class="spanish">
+<div class="language">Español</div>
+"¡Ay, madre!", dijo Tom.<br>
+"¿Cómo voy a volver a casa?"
+</div>
+
+<figure>
+<img src="images/03-TheIsland.png"
+     alt="The little island.">
+<figcaption>The island / La isla.</figcaption>
+</figure>
+
+</section>
+
+
+<!-- PAGE 4 -->
+
+<section class="page">
+
+<div class="english">
+<div class="language">English</div>
+Tom's mum and dad<br>
+were in the car park.<br>
+They had a small red car.<br>
+They looked out to sea.<br><br>
+
+"Where is Tom?" cried Mum.<br>
+"Has he gone for a walk?"<br>
+asked Dad.<br><br>
+
+"No, silly! Cats do not<br>
+go for walks on the sea!"<br><br>
+
+They saw Tom on the island.<br>
+He was safe,<br>
+but he was a long way<br>
+from home.<br><br>
+
+"We must save him!"<br>
+said Dad.
+</div>
+
+<div class="spanish">
+<div class="language">Español</div>
+La mamá y el papá de Tom<br>
+estaban en el aparcamiento.<br>
+Tenían un coche rojo pequeño.<br>
+Miraban hacia el mar.<br><br>
+
+"¿Dónde está Tom?", gritó mamá.<br>
+"¿Habrá salido a pasear?",<br>
+preguntó papá.<br><br>
+
+"¡No seas tonto!<br>
+¡Los gatos no pasean<br>
+por el mar!"<br><br>
+
+Vieron a Tom en la isla.<br>
+Estaba a salvo,<br>
+pero muy lejos de casa.<br><br>
+
+"¡Tenemos que rescatarlo!",<br>
+dijo papá.
+</div>
+
+<figure>
+<img src="images/05MomAndDadAreWorried.png"
+     alt="Mum and Dad looking worried.">
+<figcaption>Mum and Dad are worried / Mamá y papá están preocupados.</figcaption>
+</figure>
+
+</section>
+
+
+<!-- PAGE 5 -->
+
+<section class="page">
+
+<div class="english">
+<div class="language">English</div>
+A brave rescue team<br>
+came to help.<br>
+There were men<br>
+and women in the team.<br><br>
+
+They took off their<br>
+shoes and socks.<br>
+Then they went into<br>
+the cold sea.<br><br>
+
+"Oh! It is so cold!"<br>
+said one woman.<br>
+"My feet are like ice!"<br><br>
+
+They swam past the rocks.<br>
+They swam past the boats.<br>
+At last, they found Tom.<br><br>
+
+"Hello, Tom!<br>
+We have come to save you!"<br><br>
+
+"Meow!" said Tom.<br>
+He was glad to see them.
+</div>
+
+<div class="spanish">
+<div class="language">Español</div>
+Un valiente equipo<br>
+de rescate vino a ayudar.<br>
+Había hombres<br>
+y mujeres en el equipo.<br><br>
+
+Se quitaron los zapatos<br>
+y los calcetines.<br>
+Después entraron<br>
+en el agua fría.<br><br>
+
+"¡Uy! ¡Qué fría está!",<br>
+dijo una mujer.<br>
+"¡Tengo los pies como el hielo!"<br><br>
+
+Nadaron junto a las rocas.<br>
+Nadaron junto a los barcos.<br>
+Por fin encontraron a Tom.<br><br>
+
+"¡Hola, Tom!<br>
+¡Hemos venido a rescatarte!"<br><br>
+
+"¡Miau!", dijo Tom.<br>
+¡Qué alegría verlos!
+</div>
+
+<figure>
+<img src="images/06-TheRescueTeam.png"
+     alt="The brave rescue team.">
+<figcaption>The rescue team / El equipo de rescate.</figcaption>
+</figure>
+
+</section>
+
+
+<!-- PAGE 6 -->
+
+<section class="page">
+
+<div class="english">
+<div class="language">English</div>
+The rescue team<br>
+were very tired.<br>
+They had swum a long way<br>
+and could not swim<br>
+all the way back.<br><br>
+
+"Help!" said one man.<br>
+"We are too tired<br>
+to swim home!"<br><br>
+
+Tom looked at them.<br>
+Then he looked<br>
+at his surfboard.<br><br>
+
+"Do not worry," he said.<br>
+"I have a good idea!"<br><br>
+
+Tom sat on the surfboard.<br>
+The men and women<br>
+from the rescue team<br>
+all climbed on the<br>
+surfboard too.<br><br>
+
+They held on tight.<br>
+They paddled with<br>
+their hands.<br><br>
+
+Slowly, slowly,<br>
+they got back to shore.
+</div>
+
+<div class="spanish">
+<div class="language">Español</div>
+El equipo de rescate<br>
+estaba muy cansado.<br>
+Habían nadado mucho<br>
+y no podían volver<br>
+nadando hasta la playa.<br><br>
+
+"¡Socorro!", dijo un hombre.<br>
+"¡Estamos demasiado cansados<br>
+para volver nadando a casa!"<br><br>
+
+Tom los miró.<br>
+Después miró<br>
+su tabla de surf.<br><br>
+
+"No os preocupéis", dijo.<br>
+"¡Tengo una buena idea!"<br><br>
+
+Tom se sentó en la tabla.<br>
+Todos los hombres<br>
+y las mujeres del equipo<br>
+subieron también a ella.<br><br>
+
+Se agarraron muy fuerte.<br>
+Remaron con las manos.<br><br>
+
+Poco a poco,<br>
+consiguieron llegar<br>
+hasta la playa.
+</div>
+
+<figure>
+<img src="images/07-The Rescue of the Rescue Team.png"
+     alt="The rescue team paddling home with Tom.">
+<figcaption>
+Who will rescue the rescuers? /
+¿Quién rescatará a los rescatadores?
+</figcaption>
+</figure>
+
+</section>
+
+
+<!-- PAGE 7 -->
+
+<section class="page">
+
+<div class="english">
+<div class="language">English</div>
+Tom had a nice nap<br>
+on the surfboard<br>
+while the rescue team<br>
+paddled him home.<br><br>
+
+Back in the car park,<br>
+by the sea,<br>
+Mum and Dad were<br>
+very happy.<br><br>
+
+"Perhaps we should<br>
+buy Tom a surfboard,"<br>
+said Dad.<br><br>
+
+"No," said Mum.<br>
+"I think a boat<br>
+would be better!"<br><br>
+
+Tom did not mind.<br>
+He was fast asleep.<br><br>
+
+He had saved the day,<br>
+without getting his<br>
+paws wet!
+</div>
+
+<div class="spanish">
+<div class="language">Español</div>
+Tom echó una buena siesta<br>
+en la tabla de surf<br>
+mientras el equipo de rescate<br>
+lo llevaba a casa remando.<br><br>
+
+En el aparcamiento,<br>
+junto al mar,<br>
+mamá y papá estaban<br>
+muy contentos.<br><br>
+
+"Quizás deberíamos<br>
+comprarle una tabla de surf<br>
+a Tom", dijo papá.<br><br>
+
+"No", dijo mamá.<br>
+"¡Creo que sería mejor<br>
+un barco!"<br><br>
+
+A Tom no le importaba.<br>
+Estaba profundamente dormido.<br><br>
+
+¡Había salvado el día<br>
+sin mojarse las patas!
+</div>
+
+<figure>
+<img src="images/08-TheReturn.png"
+     alt="Tom and the rescue team returning home.">
+<figcaption>The return home / El regreso a casa.</figcaption>
+</figure>
+
+</section>
+
+
+<!-- PAGE 8 -->
+
+<section class="page">
+
+<div class="english">
+<div class="language">English</div>
+All the hard work<br>
+had made Tom very tired.<br><br>
+
+He ate a nice dinner<br>
+and went straight to bed.
+</div>
+
+<div class="spanish">
+<div class="language">Español</div>
+Tanto trabajo<br>
+había dejado a Tom<br>
+muy cansado.<br><br>
+
+Cenó muy bien<br>
+y se fue directamente<br>
+a la cama.
+</div>
+
+<figure>
+<img src="images/09-TomAsSleep.png"
+     alt="Tom asleep in bed.">
+<figcaption>Tom asleep in bed / Tom dormido en su cama.</figcaption>
+</figure>
+
+</section>
+
+
+<!-- PAGE 9 -->
+
+<section class="page">
+
+<div class="english">
+<div class="language">English</div>
+Soon he was fast asleep.<br>
+He dreamed he was<br>
+the captain of a little boat.<br><br>
+
+He sailed across the sea,<br>
+with the wind in his fur.<br><br>
+
+His boat was called<br>
+"The Big Meow".
+</div>
+
+<div class="spanish">
+<div class="language">Español</div>
+Pronto estaba profundamente<br>
+dormido.<br>
+Soñó que era el capitán<br>
+de un barquito.<br><br>
+
+Navegaba por el mar,<br>
+con el viento entre el pelo.<br><br>
+
+Su barco se llamaba<br>
+"El Gran Miau".
+</div>
+
+<figure>
+<img src="images/10-TheBigMeow.png"
+     alt="Captain Tom aboard The Big Meow.">
+<figcaption>
+The Big Meow / El Gran Miau.
+</figcaption>
+</figure>
+
+</section>
+
+</main>
+</body>
+</html>
