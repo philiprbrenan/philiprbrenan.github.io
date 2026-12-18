@@ -1,0 +1,650 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Photo Gallery</title>
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 24px;
+      font: 15px/1.45 system-ui, sans-serif;
+      color: #222; background: #f4f5f7;
+    }
+    header { max-width: 1500px; margin: 0 auto 22px; }
+    h1 { margin: 0 0 5px; font-size: 1.7rem; }
+    p { margin: 0; color: #666; }
+    .gallery {
+      max-width: 1500px; margin: auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+      gap: 16px;
+    }
+    .photo {
+      display: flex; flex-direction: column; gap: 7px;
+      padding: 9px; background: white; border-radius: 7px;
+      color: #444; text-decoration: none;
+      box-shadow: 0 1px 4px #00000018;
+      min-width: 0;
+    }
+    .photo img {
+      display: block; width: 100%; height: 155px;
+      object-fit: contain; background: #eee; border-radius: 4px;
+    }
+    .photo span {
+      overflow-wrap: anywhere; font-size: 12px;
+    }
+    .photo:hover { outline: 2px solid #6785b5; }
+    @media (max-width: 480px) {
+      body { padding: 12px; }
+      .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+      .photo img { height: 125px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Photo Gallery</h1>
+    <p>Select any thumbnail to open the full-size image.</p>
+  </header>
+  <main class="gallery">
+      <a class="photo" href="Classes/IMG_20260524_195218.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260524_195218.jpg" alt="IMG_20260524_195218.jpg" loading="lazy">
+        <span>IMG_20260524_195218.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260524_195504.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260524_195504.jpg" alt="IMG_20260524_195504.jpg" loading="lazy">
+        <span>IMG_20260524_195504.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260524_200507.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260524_200507.jpg" alt="IMG_20260524_200507.jpg" loading="lazy">
+        <span>IMG_20260524_200507.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260524_202253.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260524_202253.jpg" alt="IMG_20260524_202253.jpg" loading="lazy">
+        <span>IMG_20260524_202253.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260524_202645.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260524_202645.jpg" alt="IMG_20260524_202645.jpg" loading="lazy">
+        <span>IMG_20260524_202645.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260526_100318.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260526_100318.jpg" alt="IMG_20260526_100318.jpg" loading="lazy">
+        <span>IMG_20260526_100318.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260526_103529.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260526_103529.jpg" alt="IMG_20260526_103529.jpg" loading="lazy">
+        <span>IMG_20260526_103529.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260623_072309.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260623_072309.jpg" alt="IMG_20260623_072309.jpg" loading="lazy">
+        <span>IMG_20260623_072309.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260623_073635.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260623_073635.jpg" alt="IMG_20260623_073635.jpg" loading="lazy">
+        <span>IMG_20260623_073635.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260623_073653.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260623_073653.jpg" alt="IMG_20260623_073653.jpg" loading="lazy">
+        <span>IMG_20260623_073653.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260626_190017.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260626_190017.jpg" alt="IMG_20260626_190017.jpg" loading="lazy">
+        <span>IMG_20260626_190017.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260626_190229.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260626_190229.jpg" alt="IMG_20260626_190229.jpg" loading="lazy">
+        <span>IMG_20260626_190229.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260626_190233.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260626_190233.jpg" alt="IMG_20260626_190233.jpg" loading="lazy">
+        <span>IMG_20260626_190233.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260626_192855.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260626_192855.jpg" alt="IMG_20260626_192855.jpg" loading="lazy">
+        <span>IMG_20260626_192855.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260626_193117.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260626_193117.jpg" alt="IMG_20260626_193117.jpg" loading="lazy">
+        <span>IMG_20260626_193117.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260626_195639.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260626_195639.jpg" alt="IMG_20260626_195639.jpg" loading="lazy">
+        <span>IMG_20260626_195639.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260626_195824.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260626_195824.jpg" alt="IMG_20260626_195824.jpg" loading="lazy">
+        <span>IMG_20260626_195824.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260626_201223.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260626_201223.jpg" alt="IMG_20260626_201223.jpg" loading="lazy">
+        <span>IMG_20260626_201223.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260626_201238.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260626_201238.jpg" alt="IMG_20260626_201238.jpg" loading="lazy">
+        <span>IMG_20260626_201238.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260626_201752.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260626_201752.jpg" alt="IMG_20260626_201752.jpg" loading="lazy">
+        <span>IMG_20260626_201752.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260703_171703.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260703_171703.jpg" alt="IMG_20260703_171703.jpg" loading="lazy">
+        <span>IMG_20260703_171703.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260703_185332.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260703_185332.jpg" alt="IMG_20260703_185332.jpg" loading="lazy">
+        <span>IMG_20260703_185332.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260710_205041.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260710_205041.jpg" alt="IMG_20260710_205041.jpg" loading="lazy">
+        <span>IMG_20260710_205041.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260711_180240.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260711_180240.jpg" alt="IMG_20260711_180240.jpg" loading="lazy">
+        <span>IMG_20260711_180240.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260711_182938.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260711_182938.jpg" alt="IMG_20260711_182938.jpg" loading="lazy">
+        <span>IMG_20260711_182938.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260711_184648.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260711_184648.jpg" alt="IMG_20260711_184648.jpg" loading="lazy">
+        <span>IMG_20260711_184648.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260712_210222.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260712_210222.jpg" alt="IMG_20260712_210222.jpg" loading="lazy">
+        <span>IMG_20260712_210222.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260712_210309.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260712_210309.jpg" alt="IMG_20260712_210309.jpg" loading="lazy">
+        <span>IMG_20260712_210309.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260715_081004.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260715_081004.jpg" alt="IMG_20260715_081004.jpg" loading="lazy">
+        <span>IMG_20260715_081004.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260715_082606.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260715_082606.jpg" alt="IMG_20260715_082606.jpg" loading="lazy">
+        <span>IMG_20260715_082606.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260715_083936.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260715_083936.jpg" alt="IMG_20260715_083936.jpg" loading="lazy">
+        <span>IMG_20260715_083936.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260718_194023.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260718_194023.jpg" alt="IMG_20260718_194023.jpg" loading="lazy">
+        <span>IMG_20260718_194023.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260718_200502.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260718_200502.jpg" alt="IMG_20260718_200502.jpg" loading="lazy">
+        <span>IMG_20260718_200502.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260718_202258.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260718_202258.jpg" alt="IMG_20260718_202258.jpg" loading="lazy">
+        <span>IMG_20260718_202258.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260722_065914.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260722_065914.jpg" alt="IMG_20260722_065914.jpg" loading="lazy">
+        <span>IMG_20260722_065914.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260722_071010.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260722_071010.jpg" alt="IMG_20260722_071010.jpg" loading="lazy">
+        <span>IMG_20260722_071010.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260722_075407.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260722_075407.jpg" alt="IMG_20260722_075407.jpg" loading="lazy">
+        <span>IMG_20260722_075407.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260722_081614.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260722_081614.jpg" alt="IMG_20260722_081614.jpg" loading="lazy">
+        <span>IMG_20260722_081614.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260722_081842.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260722_081842.jpg" alt="IMG_20260722_081842.jpg" loading="lazy">
+        <span>IMG_20260722_081842.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260722_091914.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260722_091914.jpg" alt="IMG_20260722_091914.jpg" loading="lazy">
+        <span>IMG_20260722_091914.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260729_203322.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260729_203322.jpg" alt="IMG_20260729_203322.jpg" loading="lazy">
+        <span>IMG_20260729_203322.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260806_170448.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260806_170448.jpg" alt="IMG_20260806_170448.jpg" loading="lazy">
+        <span>IMG_20260806_170448.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260806_170648.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260806_170648.jpg" alt="IMG_20260806_170648.jpg" loading="lazy">
+        <span>IMG_20260806_170648.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260806_172053.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260806_172053.jpg" alt="IMG_20260806_172053.jpg" loading="lazy">
+        <span>IMG_20260806_172053.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260806_172302.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260806_172302.jpg" alt="IMG_20260806_172302.jpg" loading="lazy">
+        <span>IMG_20260806_172302.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260806_182929.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260806_182929.jpg" alt="IMG_20260806_182929.jpg" loading="lazy">
+        <span>IMG_20260806_182929.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260806_185757.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260806_185757.jpg" alt="IMG_20260806_185757.jpg" loading="lazy">
+        <span>IMG_20260806_185757.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260807_202541.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260807_202541.jpg" alt="IMG_20260807_202541.jpg" loading="lazy">
+        <span>IMG_20260807_202541.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260808_175017.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260808_175017.jpg" alt="IMG_20260808_175017.jpg" loading="lazy">
+        <span>IMG_20260808_175017.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260809_164747.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260809_164747.jpg" alt="IMG_20260809_164747.jpg" loading="lazy">
+        <span>IMG_20260809_164747.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260809_164950.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260809_164950.jpg" alt="IMG_20260809_164950.jpg" loading="lazy">
+        <span>IMG_20260809_164950.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260809_171008.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260809_171008.jpg" alt="IMG_20260809_171008.jpg" loading="lazy">
+        <span>IMG_20260809_171008.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260810_164304.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260810_164304.jpg" alt="IMG_20260810_164304.jpg" loading="lazy">
+        <span>IMG_20260810_164304.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260810_172509.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260810_172509.jpg" alt="IMG_20260810_172509.jpg" loading="lazy">
+        <span>IMG_20260810_172509.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260810_182824.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260810_182824.jpg" alt="IMG_20260810_182824.jpg" loading="lazy">
+        <span>IMG_20260810_182824.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260812_180102.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260812_180102.jpg" alt="IMG_20260812_180102.jpg" loading="lazy">
+        <span>IMG_20260812_180102.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260812_191520.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260812_191520.jpg" alt="IMG_20260812_191520.jpg" loading="lazy">
+        <span>IMG_20260812_191520.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260814_190134.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260814_190134.jpg" alt="IMG_20260814_190134.jpg" loading="lazy">
+        <span>IMG_20260814_190134.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260822_184704.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260822_184704.jpg" alt="IMG_20260822_184704.jpg" loading="lazy">
+        <span>IMG_20260822_184704.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260822_195000.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260822_195000.jpg" alt="IMG_20260822_195000.jpg" loading="lazy">
+        <span>IMG_20260822_195000.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260822_200442.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260822_200442.jpg" alt="IMG_20260822_200442.jpg" loading="lazy">
+        <span>IMG_20260822_200442.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260823_200134.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260823_200134.jpg" alt="IMG_20260823_200134.jpg" loading="lazy">
+        <span>IMG_20260823_200134.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260823_200148.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260823_200148.jpg" alt="IMG_20260823_200148.jpg" loading="lazy">
+        <span>IMG_20260823_200148.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260823_201158.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260823_201158.jpg" alt="IMG_20260823_201158.jpg" loading="lazy">
+        <span>IMG_20260823_201158.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260826_180545.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260826_180545.jpg" alt="IMG_20260826_180545.jpg" loading="lazy">
+        <span>IMG_20260826_180545.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260826_180602.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260826_180602.jpg" alt="IMG_20260826_180602.jpg" loading="lazy">
+        <span>IMG_20260826_180602.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260826_192129.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260826_192129.jpg" alt="IMG_20260826_192129.jpg" loading="lazy">
+        <span>IMG_20260826_192129.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260829_193431.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260829_193431.jpg" alt="IMG_20260829_193431.jpg" loading="lazy">
+        <span>IMG_20260829_193431.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260901_171159.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260901_171159.jpg" alt="IMG_20260901_171159.jpg" loading="lazy">
+        <span>IMG_20260901_171159.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260901_171807.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260901_171807.jpg" alt="IMG_20260901_171807.jpg" loading="lazy">
+        <span>IMG_20260901_171807.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260906_154235.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260906_154235.jpg" alt="IMG_20260906_154235.jpg" loading="lazy">
+        <span>IMG_20260906_154235.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20260921_184536.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20260921_184536.jpg" alt="IMG_20260921_184536.jpg" loading="lazy">
+        <span>IMG_20260921_184536.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261004_164320.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261004_164320.jpg" alt="IMG_20261004_164320.jpg" loading="lazy">
+        <span>IMG_20261004_164320.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261004_165744.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261004_165744.jpg" alt="IMG_20261004_165744.jpg" loading="lazy">
+        <span>IMG_20261004_165744.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261004_171022.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261004_171022.jpg" alt="IMG_20261004_171022.jpg" loading="lazy">
+        <span>IMG_20261004_171022.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261004_171136.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261004_171136.jpg" alt="IMG_20261004_171136.jpg" loading="lazy">
+        <span>IMG_20261004_171136.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261004_173813.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261004_173813.jpg" alt="IMG_20261004_173813.jpg" loading="lazy">
+        <span>IMG_20261004_173813.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261004_173829.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261004_173829.jpg" alt="IMG_20261004_173829.jpg" loading="lazy">
+        <span>IMG_20261004_173829.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261006_181129.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261006_181129.jpg" alt="IMG_20261006_181129.jpg" loading="lazy">
+        <span>IMG_20261006_181129.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261008_173211.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261008_173211.jpg" alt="IMG_20261008_173211.jpg" loading="lazy">
+        <span>IMG_20261008_173211.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261013_173748.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261013_173748.jpg" alt="IMG_20261013_173748.jpg" loading="lazy">
+        <span>IMG_20261013_173748.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261016_145254.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261016_145254.jpg" alt="IMG_20261016_145254.jpg" loading="lazy">
+        <span>IMG_20261016_145254.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261016_145405.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261016_145405.jpg" alt="IMG_20261016_145405.jpg" loading="lazy">
+        <span>IMG_20261016_145405.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261016_150643.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261016_150643.jpg" alt="IMG_20261016_150643.jpg" loading="lazy">
+        <span>IMG_20261016_150643.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261016_153715.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261016_153715.jpg" alt="IMG_20261016_153715.jpg" loading="lazy">
+        <span>IMG_20261016_153715.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261016_184300.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261016_184300.jpg" alt="IMG_20261016_184300.jpg" loading="lazy">
+        <span>IMG_20261016_184300.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261017_174328.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261017_174328.jpg" alt="IMG_20261017_174328.jpg" loading="lazy">
+        <span>IMG_20261017_174328.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261017_174333.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261017_174333.jpg" alt="IMG_20261017_174333.jpg" loading="lazy">
+        <span>IMG_20261017_174333.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261018_174232.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261018_174232.jpg" alt="IMG_20261018_174232.jpg" loading="lazy">
+        <span>IMG_20261018_174232.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261018_180554.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261018_180554.jpg" alt="IMG_20261018_180554.jpg" loading="lazy">
+        <span>IMG_20261018_180554.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261018_182044.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261018_182044.jpg" alt="IMG_20261018_182044.jpg" loading="lazy">
+        <span>IMG_20261018_182044.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261020_165210.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261020_165210.jpg" alt="IMG_20261020_165210.jpg" loading="lazy">
+        <span>IMG_20261020_165210.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261020_170200.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261020_170200.jpg" alt="IMG_20261020_170200.jpg" loading="lazy">
+        <span>IMG_20261020_170200.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261020_170840.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261020_170840.jpg" alt="IMG_20261020_170840.jpg" loading="lazy">
+        <span>IMG_20261020_170840.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261020_180521.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261020_180521.jpg" alt="IMG_20261020_180521.jpg" loading="lazy">
+        <span>IMG_20261020_180521.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261021_162720.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261021_162720.jpg" alt="IMG_20261021_162720.jpg" loading="lazy">
+        <span>IMG_20261021_162720.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261021_172333.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261021_172333.jpg" alt="IMG_20261021_172333.jpg" loading="lazy">
+        <span>IMG_20261021_172333.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261021_173517.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261021_173517.jpg" alt="IMG_20261021_173517.jpg" loading="lazy">
+        <span>IMG_20261021_173517.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261021_173632.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261021_173632.jpg" alt="IMG_20261021_173632.jpg" loading="lazy">
+        <span>IMG_20261021_173632.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261021_173754.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261021_173754.jpg" alt="IMG_20261021_173754.jpg" loading="lazy">
+        <span>IMG_20261021_173754.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261021_173916.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261021_173916.jpg" alt="IMG_20261021_173916.jpg" loading="lazy">
+        <span>IMG_20261021_173916.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261021_174010.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261021_174010.jpg" alt="IMG_20261021_174010.jpg" loading="lazy">
+        <span>IMG_20261021_174010.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261021_174132.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261021_174132.jpg" alt="IMG_20261021_174132.jpg" loading="lazy">
+        <span>IMG_20261021_174132.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261021_174349.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261021_174349.jpg" alt="IMG_20261021_174349.jpg" loading="lazy">
+        <span>IMG_20261021_174349.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261021_174753.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261021_174753.jpg" alt="IMG_20261021_174753.jpg" loading="lazy">
+        <span>IMG_20261021_174753.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261023_182524.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261023_182524.jpg" alt="IMG_20261023_182524.jpg" loading="lazy">
+        <span>IMG_20261023_182524.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261025_152144.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261025_152144.jpg" alt="IMG_20261025_152144.jpg" loading="lazy">
+        <span>IMG_20261025_152144.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261025_153350.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261025_153350.jpg" alt="IMG_20261025_153350.jpg" loading="lazy">
+        <span>IMG_20261025_153350.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261025_155059.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261025_155059.jpg" alt="IMG_20261025_155059.jpg" loading="lazy">
+        <span>IMG_20261025_155059.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261025_161344.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261025_161344.jpg" alt="IMG_20261025_161344.jpg" loading="lazy">
+        <span>IMG_20261025_161344.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261027_164848.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261027_164848.jpg" alt="IMG_20261027_164848.jpg" loading="lazy">
+        <span>IMG_20261027_164848.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261027_171619.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261027_171619.jpg" alt="IMG_20261027_171619.jpg" loading="lazy">
+        <span>IMG_20261027_171619.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261101_103417.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261101_103417.jpg" alt="IMG_20261101_103417.jpg" loading="lazy">
+        <span>IMG_20261101_103417.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261101_121633.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261101_121633.jpg" alt="IMG_20261101_121633.jpg" loading="lazy">
+        <span>IMG_20261101_121633.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261101_152514.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261101_152514.jpg" alt="IMG_20261101_152514.jpg" loading="lazy">
+        <span>IMG_20261101_152514.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261101_154530.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261101_154530.jpg" alt="IMG_20261101_154530.jpg" loading="lazy">
+        <span>IMG_20261101_154530.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261102_115257.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261102_115257.jpg" alt="IMG_20261102_115257.jpg" loading="lazy">
+        <span>IMG_20261102_115257.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261102_115308.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261102_115308.jpg" alt="IMG_20261102_115308.jpg" loading="lazy">
+        <span>IMG_20261102_115308.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261102_130138.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261102_130138.jpg" alt="IMG_20261102_130138.jpg" loading="lazy">
+        <span>IMG_20261102_130138.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261102_130329.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261102_130329.jpg" alt="IMG_20261102_130329.jpg" loading="lazy">
+        <span>IMG_20261102_130329.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261102_130337.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261102_130337.jpg" alt="IMG_20261102_130337.jpg" loading="lazy">
+        <span>IMG_20261102_130337.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261107_130009.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261107_130009.jpg" alt="IMG_20261107_130009.jpg" loading="lazy">
+        <span>IMG_20261107_130009.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261107_132005.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261107_132005.jpg" alt="IMG_20261107_132005.jpg" loading="lazy">
+        <span>IMG_20261107_132005.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261107_135133.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261107_135133.jpg" alt="IMG_20261107_135133.jpg" loading="lazy">
+        <span>IMG_20261107_135133.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261107_135640.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261107_135640.jpg" alt="IMG_20261107_135640.jpg" loading="lazy">
+        <span>IMG_20261107_135640.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261107_135917.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261107_135917.jpg" alt="IMG_20261107_135917.jpg" loading="lazy">
+        <span>IMG_20261107_135917.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261107_141259.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261107_141259.jpg" alt="IMG_20261107_141259.jpg" loading="lazy">
+        <span>IMG_20261107_141259.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261107_142657.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261107_142657.jpg" alt="IMG_20261107_142657.jpg" loading="lazy">
+        <span>IMG_20261107_142657.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261107_144459.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261107_144459.jpg" alt="IMG_20261107_144459.jpg" loading="lazy">
+        <span>IMG_20261107_144459.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261107_144602.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261107_144602.jpg" alt="IMG_20261107_144602.jpg" loading="lazy">
+        <span>IMG_20261107_144602.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261107_145519.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261107_145519.jpg" alt="IMG_20261107_145519.jpg" loading="lazy">
+        <span>IMG_20261107_145519.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261107_150037.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261107_150037.jpg" alt="IMG_20261107_150037.jpg" loading="lazy">
+        <span>IMG_20261107_150037.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261108_155637.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261108_155637.jpg" alt="IMG_20261108_155637.jpg" loading="lazy">
+        <span>IMG_20261108_155637.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261108_162125.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261108_162125.jpg" alt="IMG_20261108_162125.jpg" loading="lazy">
+        <span>IMG_20261108_162125.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261108_162700.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261108_162700.jpg" alt="IMG_20261108_162700.jpg" loading="lazy">
+        <span>IMG_20261108_162700.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261108_162707.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261108_162707.jpg" alt="IMG_20261108_162707.jpg" loading="lazy">
+        <span>IMG_20261108_162707.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261108_163220.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261108_163220.jpg" alt="IMG_20261108_163220.jpg" loading="lazy">
+        <span>IMG_20261108_163220.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261108_163625.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261108_163625.jpg" alt="IMG_20261108_163625.jpg" loading="lazy">
+        <span>IMG_20261108_163625.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261108_165240.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261108_165240.jpg" alt="IMG_20261108_165240.jpg" loading="lazy">
+        <span>IMG_20261108_165240.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261108_165748.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261108_165748.jpg" alt="IMG_20261108_165748.jpg" loading="lazy">
+        <span>IMG_20261108_165748.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261108_170432.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261108_170432.jpg" alt="IMG_20261108_170432.jpg" loading="lazy">
+        <span>IMG_20261108_170432.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261109_132726.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261109_132726.jpg" alt="IMG_20261109_132726.jpg" loading="lazy">
+        <span>IMG_20261109_132726.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261109_142313.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261109_142313.jpg" alt="IMG_20261109_142313.jpg" loading="lazy">
+        <span>IMG_20261109_142313.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261111_075402.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261111_075402.jpg" alt="IMG_20261111_075402.jpg" loading="lazy">
+        <span>IMG_20261111_075402.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261112_125253.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261112_125253.jpg" alt="IMG_20261112_125253.jpg" loading="lazy">
+        <span>IMG_20261112_125253.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261112_130431.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261112_130431.jpg" alt="IMG_20261112_130431.jpg" loading="lazy">
+        <span>IMG_20261112_130431.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261113_135707.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261113_135707.jpg" alt="IMG_20261113_135707.jpg" loading="lazy">
+        <span>IMG_20261113_135707.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261113_144422.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261113_144422.jpg" alt="IMG_20261113_144422.jpg" loading="lazy">
+        <span>IMG_20261113_144422.jpg</span>
+      </a>
+      <a class="photo" href="Classes/IMG_20261115_103325.jpg" target="_blank" rel="noopener">
+        <img src="Classes/IMG_20261115_103325.jpg" alt="IMG_20261115_103325.jpg" loading="lazy">
+        <span>IMG_20261115_103325.jpg</span>
+      </a>
+  </main>
+</body>
+</html>
